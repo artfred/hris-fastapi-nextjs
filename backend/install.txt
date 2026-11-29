@@ -1,0 +1,4 @@
+pip install fastapi uvicorn sqlalchemy pydantic
+pip install python-dotenv
+pip install "sqlalchemy[asyncio]" greenlet
+pip install asyncpg
